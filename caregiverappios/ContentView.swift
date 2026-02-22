@@ -6,16 +6,15 @@
 //
 
 import SwiftUI
+import WebKit
 
 struct ContentView: View {
+    private var url: URL = URL(string: "https://www.caretosher.com")!
+    
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        WebView(url: url)
+            .padding(.top, 1)
+            
     }
 }
 
